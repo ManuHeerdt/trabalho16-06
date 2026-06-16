@@ -1,0 +1,20 @@
+// Nome: Emanuelly Heerdt
+// Turma: 3º Ano A Manhã
+// Exercício: 10
+
+
+#include <stdio.h>
+
+int main() {
+int numero;
+
+printf("Digite um numero: ");
+scanf("%d", &numero);
+
+if (numero % 5 == 0)
+printf("Multiplo de 5");
+else
+printf("Nao e multiplo de 5");
+
+return 0;
+}
